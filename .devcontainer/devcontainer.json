@@ -4,7 +4,7 @@
 	"name": "Azure SWA with .NET 8.0",
 	"image": "mcr.microsoft.com/devcontainers/dotnet:8.0",
 	"features": {
-		"ghcr.io/devcontainers/features/node:1": {
+		"ghcr.io/devcontainers/features/node:2": {
 			"version": "lts/iron"
 		},
     	"ghcr.io/jlaundry/devcontainer-features/azure-functions-core-tools:1": {}
